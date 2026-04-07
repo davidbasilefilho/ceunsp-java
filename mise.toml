@@ -1,2 +1,6 @@
 [tools]
+bun = "latest"
 java = "latest"
+
+[tasks.format]
+run = "bun run tools/format.ts"
